@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEOMETRIA — Геометрія уяви</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101018;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ШАПКА */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #191925;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffbd59;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffbd59;
+}
+
+/* ГОЛОВНА */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background:
+    radial-gradient(circle at center, #49305e, #101018 70%);
+}
+
+.hero h1 {
+    font-size: 75px;
+    color: #ffbd59;
+    text-shadow: 0 0 30px #ff9d36;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 25px auto;
+    font-size: 19px;
+    color: #ddd;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 35px;
+    background: linear-gradient(90deg, #ffbd59, #ff6b6b);
+    color: #15151e;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ffbd59;
+}
+
+/* ГАЛЕРЕЯ */
+
+.gallery {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 40px;
+    color: #ffbd59;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 45px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #20202d;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid #393345;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 30px #a65cff66;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #ffbd59;
+    font-size: 23px;
+    margin: 20px 10px;
+}
+
+.card p {
+    color: #ccc;
+    padding: 0 20px 25px;
+    line-height: 1.6;
+}
+
+/* ПРО САЙТ */
+
+.about {
+    padding: 80px 10%;
+    background: #191925;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 38px;
+    color: #ffbd59;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+/* ЦИТАТА */
+
+.quote {
+    padding: 70px 20px;
+    text-align: center;
+    font-size: 30px;
+    color: #ffbd59;
+    font-style: italic;
+}
+
+/* ФУТЕР */
+
+footer {
+    background: #0a0a10;
+    text-align: center;
+    padding: 30px;
+    color: #999;
+}
+
+/* АНІМАЦІЯ */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero h1, .hero p {
+    animation: appear 1.2s ease;
+}
+
+/* ТЕЛЕФОН */
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GEOMETRIA.</div>
+
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#about">Про нас</a>
+    </nav>
+</header>
+
+<!-- ГОЛОВНА СТОРІНКА -->
+
+<section class="hero" id="home">
+    <div>
+        <h1>ГЕОМЕТРІЯ<br>УЯВИ</h1>
+
+        <p>
+        Ласкаво просимо у світ абстрактного мистецтва!
+        Тут звичайні геометричні форми перетворюються
+        на неймовірні композиції, а кольори створюють
+        власні історії та передають емоції.
+        </p>
+
+        <a href="#gallery" class="button">
+            ВІДКРИТИ ГАЛЕРЕЮ ✨
+        </a>
+    </div>
+</section>
+
+<!-- КАРТИНИ -->
+
+<section class="gallery" id="gallery">
+
+    <h2>НАША ГАЛЕРЕЯ</h2>
+
+    <p class="subtitle">
+        Три картини — три різні світи фантазії.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="assets/art1.jpg"
+            alt="Кольорова геометрична композиція">
+
+            <h3>Кольоровий імпульс</h3>
+
+            <p>
+            Яскраві кольори, кола та лінії
+            створюють відчуття енергії,
+            руху та нескінченної творчості.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="assets/art2.jpg"
+            alt="Геометричні візерунки">
+
+            <h3>Ритм візерунків</h3>
+
+            <p>
+            Поєднання орнаментів,
+            симетрії та незвичайних форм
+            створює справжній візуальний вибух.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="assets/art3.jpg"
+            alt="Неонова геометрична абстракція">
+
+            <h3>Неонова архітектура</h3>
+
+            <p>
+            Гострі кути, яскраві контрасти
+            та незвичайні фігури переносять
+            нас у мистецтво майбутнього.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ПРО САЙТ -->
+
+<section class="about" id="about">
+
+    <h2>ПРО GEOMETRIA</h2>
+
+    <p>
+    GEOMETRIA — це простір сучасного абстрактного
+    мистецтва, де кожна лінія має значення,
+    кожен колір створює настрій, а кожна форма
+    відкриває нові можливості для фантазії.
+
+    Наша мета — показати, що мистецтво не має
+    обмежень. Воно починається з уяви!
+    </p>
+
+</section>
+
+<div class="quote">
+    «Мистецтво починається там,
+    де уява виходить за межі звичного».
+</div>
+
+<footer>
+    © 2026 GEOMETRIA | Створено з ❤️
+</footer>
+
+</body>
+</html>
